@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pem
+*.hex
+*.key
+.secrets/
+operator-agent.json
+mcp-registry-*
+node_modules/
