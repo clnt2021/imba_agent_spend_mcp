@@ -114,7 +114,7 @@
     {
       "name": "list_esim_plans",
       "title": "List eSIM plans",
-      "description": "POST /api/esim/plans. Travel/data eSIM. esim_provider=yesim. Optional country ISO2. Use plan id with purchase_esim. Space catalog calls ~1s apart (agent catalog_gap).",
+      "description": "POST /api/esim/plans. Travel/data eSIM catalog. Optional country ISO2. Use plan id with purchase_esim. Space catalog calls ~1s apart (agent catalog_gap).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -444,7 +444,7 @@
     {
       "name": "kyt_quote",
       "title": "KYT price",
-      "description": "POST /api/kyt_quote (client schema, not /api/client/kyt_* and not partner). Debits 2401 when a check runs. Off unless didit.enabled and didit.agent_api. Does not gate TRON deposit. Space catalog calls ~1s apart.",
+      "description": "POST /api/kyt_quote (client schema, not /api/client/kyt_* and not partner). Debits 2401 when a check runs. Off unless KYT screening is enabled for Agent API. Does not gate TRON deposit. Space catalog calls ~1s apart.",
       "inputSchema": {
         "type": "object",
         "properties": {}
