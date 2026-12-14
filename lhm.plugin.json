@@ -3,7 +3,7 @@
   "authorUrl": "https://github.com/clnt2021",
   "category": "stocks-finance",
   "cloudEndpoint": "https://imbawallet.com/mcp/spend",
-  "description": "IMBA Agent Spend MCP: Visa prepaid, travel eSIM, gift cards, and KYT with USDT TRC-20 and the operator Ed25519 key. No withdraw.",
+  "description": "Ed25519 MCP server for AI agents (zero crypto withdrawal): virtual Visa/Mastercard prepaid, KYT screening (TRON USDT), travel eSIM & 20k gift cards.",
   "homepage": "https://github.com/clnt2021/imba_agent_spend_mcp",
   "icon": "https://raw.githubusercontent.com/clnt2021/imba_agent_spend_mcp/main/assets/logo.png",
   "identifier": "clnt2021-imba-agent-spend",
@@ -13,11 +13,14 @@
   "tags": [
     "mcp",
     "imba",
+    "ed25519",
     "agent-api",
     "prepaid-visa",
+    "travel-esim",
     "esim",
     "gift-cards",
     "usdt",
+    "tron-usdt",
     "kyt"
   ],
   "tools": [

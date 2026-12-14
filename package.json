@@ -2,6 +2,6 @@
   "name": "imba-agent-spend-mcp",
   "private": true,
   "version": "0.1.4",
-  "description": "IMBA Agent Spend MCP: Visa prepaid, travel eSIM, gift cards, and KYT with USDT TRC-20 and the operator Ed25519 key. No withdraw.",
+  "description": "Ed25519 MCP server for AI agents (zero crypto withdrawal): virtual Visa/Mastercard prepaid, KYT screening (TRON USDT), travel eSIM & 20k gift cards.",
   "license": "MIT"
 }
